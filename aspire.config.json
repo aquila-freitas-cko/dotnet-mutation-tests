@@ -1,0 +1,5 @@
+{
+  "appHost": {
+    "path": "dotnet-mutation-tests.AppHost/dotnet-mutation-tests.AppHost.csproj"
+  }
+}

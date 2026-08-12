@@ -1,0 +1,17 @@
+# Build artifacts
+**/obj/
+**/bin/
+**/StrykerOutput/
+frontend/obj*/
+
+# Node
+**/node_modules/
+
+# OS
+.DS_Store
+
+# Claude Code
+.claude/
+
+# Archives
+*.zip

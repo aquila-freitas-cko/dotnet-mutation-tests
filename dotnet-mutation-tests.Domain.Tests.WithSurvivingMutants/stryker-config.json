@@ -1,0 +1,17 @@
+{
+  "stryker-config": {
+    "solution": "../dotnet-mutation-tests.sln",
+    "project": "dotnet-mutation-tests.Domain.csproj",
+    "reporters": [
+      "html",
+      "progress",
+      "cleartext"
+    ],
+    "test-runner": "vstest",
+    "thresholds": {
+      "high": 80,
+      "low": 70,
+      "break": 70
+    }
+  }
+}
